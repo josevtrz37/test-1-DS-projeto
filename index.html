@@ -1,63 +1,39 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Loja do Zé</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <div class="pagina">
+    <main class="pagina">
         <div class="card">
             <header class="card-cabecalho">
                 <h1>Loja do Zé</h1>
-                <p class="card-subtitulo">Gerencie a categoria de produtos</p>
+                <p class="card-subtitulo">Gerencie os produtos</p>
             </header>
+
             <div class="card-corpo">
                 <section class="secao-form">
-                    <h2>Nova categoria</h2>
-                    <form id="form-categoria" class="form-categoria">
-                        <input type="text" id="descricao" placeholder="Ex: Brinquedos">
-                        <div class="buttonDiv">
-                            <button id="btnCadastrar" type="submit" class="btn btn-cadastrar">Cadastrar</button>
-                            <button id="btnLimpar" type="reset" class="btn btn-limpar">Limpar</button>
-                        </div>
+                    <h2>Novo Produto</h2>
+                    <form id="form-produto" class="form-produto" style="flex-wrap: wrap;">
+                        <input type="text" id="nome" placeholder="Nome" required>
+                        <input type="text" id="descricao" placeholder="Descrição">
+                        <input type="number" id="preco" step="0.01" placeholder="Preço" required>
+                        <button type="submit" class="btn btn-cadastrar">Cadastrar</button>
+                        <button type="reset" class="btn">Limpar</button>
                     </form>
-                    <p id="mensagem"></p>
-                </section>
-
-                <section class="secao-lista">
-                    <h2>Categorias</h2>
-                    <ul id="lista-categorias"></ul>
-                </section>
-
-                <section class="secao-form">
-                    <h2>Novo produto</h2>
-                    <form id="form-produto" class="form-categoria form-produto">
-                        <input type="text" id="produto-nome" placeholder="Nome">
-                        <input type="text" id="produto-descricao" placeholder="Descrição">
-                        <input type="number" step="0.01" id="produto-preco" placeholder="Preço">
-                        <input type="date" id="produto-validade" placeholder="Validade">
-                        <div class="buttonDiv">
-                            <button id="btnCadastrarProduto" type="submit" class="btn btn-cadastrar">Cadastrar</button>
-                            <button id="btnLimparProduto" type="reset" class="btn btn-limpar">Limpar</button>
-                        </div>
-                    </form>
-                    <p id="mensagem-produto"></p>
+                    <p id="mensagem" class="mensagem"></p>
                 </section>
 
                 <section class="secao-lista">
                     <h2>Produtos</h2>
-                    <ul id="lista-produtos"></ul>
+                    <ul id="lista-produtos" class="lista-produtos"></ul>
                 </section>
-
             </div>
-            <!-- Para iniciar o projeto de npm Start -->
         </div>
-    </div>
+    </main>
     <script src="app.js"></script>
 </body>
-
 </html>
